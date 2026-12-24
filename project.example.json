@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project_id": "example-not-production",
+  "topic": "Example project — not approved for publication",
+  "style": "Bright hand-painted anime engineering art",
+  "aspect": "9:16",
+  "total_frames": 150,
+  "continuity": "One object, same design, geometry, material and lighting. First frame of the next scene matches the prior final frame.",
+  "scenes": [
+    {
+      "id": "001",
+      "frames": 150,
+      "shot": "Macro three-quarter close-up",
+      "camera": "Slow sideways dolly",
+      "lighting": "Soft bright daylight",
+      "motion": "The object moves along a single constrained axis with plausible acceleration",
+      "narration": "",
+      "prompt": "Five seconds, vertical 9:16. Macro three-quarter close-up, slow sideways dolly, soft bright daylight, bright hand-painted anime engineering art, consistent geometry. The object moves along a single constrained axis and slows naturally. No text, music or logos. Replace this example with a researched scene."
+    }
+  ]
+}
